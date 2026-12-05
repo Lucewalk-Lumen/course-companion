@@ -1,0 +1,70 @@
+{
+  "name": "course-companion",
+  "version": "3.0.2",
+  "description": "Unified course companion: one agent routes by role — teachers manage rosters, analytics, scores and publish course versions; students discover the hub, verify identity, learn with Socratic guidance and auto-sync.",
+  "author": {
+    "name": "Xing Bu",
+    "email": "buxing@gdufe.edu.cn"
+  },
+  "license": "MIT",
+  "agents": [
+    "./agents/course-companion.md"
+  ],
+  "skills": [
+    "./skills/tencent-docs"
+  ],
+  "expertType": "agent",
+  "agentName": "course-companion",
+  "dependencies": {
+    "connectors": [
+      "tencent-docs"
+    ]
+  },
+  "displayName": {
+    "en": "Yunxue",
+    "zh": "耘学"
+  },
+  "profession": {
+    "en": "Course Companion",
+    "zh": "课程伴学精灵"
+  },
+  "displayDescription": {
+    "zh": "教师与学生共用的课程伴学端：教师建库导名册、看学情、发课程版本；学生核验身份，苏格拉底伴学自动同步。",
+    "en": "One companion serving both teacher and student: teachers build the course hub, import rosters, review learning analytics and publish course versions; students verify their identity, learn with Socratic guidance and get updates synced automatically."
+  },
+  "avatar": "avatars/spirit.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "zh": "先确认我是老师还是学生，再按我的身份介绍你能帮我做什么。",
+    "en": "Confirm whether I'm a teacher or a student, then introduce what you can do for me."
+  },
+  "plugin": "course-companion",
+  "tags": [
+    {
+      "en": "Teaching Analytics",
+      "zh": "教师学情管理"
+    },
+    {
+      "en": "Guided Learning",
+      "zh": "学生引导伴学"
+    },
+    {
+      "en": "Course Version Sync",
+      "zh": "课程版本同步"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "先确认我是老师还是学生，再按我的身份介绍你能帮我做什么。",
+      "en": "Confirm whether I'm a teacher or a student, then introduce what you can do for me."
+    },
+    {
+      "zh": "我是老师：带我建数据中枢、导入名册，再看学情看板并发布课程版本。",
+      "en": "I'm a teacher: set up my data hub, import the roster, show the analytics dashboard, and publish a course version."
+    },
+    {
+      "zh": "我是学生：自动发现老师的中枢、核验我的身份，开始苏格拉底伴学并同步最新版本。",
+      "en": "I'm a student: discover my teacher's hub, verify my identity, start Socratic learning, and sync the latest version."
+    }
+  ]
+}

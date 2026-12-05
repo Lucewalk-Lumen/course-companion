@@ -1,0 +1,5 @@
+{
+  "version": 2,
+  "note": "耘学 · 课程伴学统一端（3.0.2）零预设占位配置：本包不预置任何课程与定位。教师首次设置建库后按 courses.<course_id> 注入权威定位（hub_file_id / hub_sheets / usage_file_id / usage_sheet）；学生运行期由 discover_hub.py 发现后只写自己的本地副本，不改教师回写语义。",
+  "courses": {}
+}
